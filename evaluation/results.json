@@ -1,0 +1,410 @@
+{
+  "summary": {
+    "run": {
+      "client": "recorded",
+      "model": "claude-opus-5-5",
+      "at": "2026-12-01T12:20:26+00:00"
+    },
+    "documents_sorted": "20/20",
+    "field_accuracy_quoted": "522/536",
+    "field_accuracy_photo_labels": "28/28",
+    "quotes_verified_on_text_layer": "499/501",
+    "wrong_values_passed_as_verified": 0,
+    "wrong_values_caught": 2,
+    "facts_sent_to_reviewer": 22,
+    "reconciliation_figures_after_review": "21/24",
+    "blocked_as_expected": true,
+    "answer_citations": 7,
+    "answer_parts_dropped": 1,
+    "unsupported_figures_reaching_reviewer": 0,
+    "draft_sections_rejected": 1
+  },
+  "claims": [
+    {
+      "claim_number": "CLM-26-0871",
+      "documents": {
+        "found": 9,
+        "expected": 9,
+        "unexpected": []
+      },
+      "fields": {
+        "quoted_correct": 262,
+        "quoted_total": 262,
+        "labels_correct": 12,
+        "labels_total": 12,
+        "misses": [],
+        "wrong_but_verified": [],
+        "wrong_and_caught": [],
+        "checks": {
+          "verified": 249,
+          "inferred": 65,
+          "visual": 15
+        },
+        "quotes_checked": 246,
+        "quotes_verified": 246
+      },
+      "review": {
+        "sent_to_reviewer": 15,
+        "confirmed": 15,
+        "corrected": 0
+      },
+      "status_before_review": "needs_review",
+      "status_after_review": "reconciled",
+      "reconciliation": {
+        "figures": {
+          "rcv": {
+            "expected": "48312.40",
+            "got": "48312.40",
+            "ok": true
+          },
+          "recoverable": {
+            "expected": "8420.15",
+            "got": "8420.15",
+            "ok": true
+          },
+          "non_recoverable": {
+            "expected": "1450.00",
+            "got": "1450.00",
+            "ok": true
+          },
+          "acv": {
+            "expected": "38442.25",
+            "got": "38442.25",
+            "ok": true
+          },
+          "deductible": {
+            "expected": "3850.00",
+            "got": "3850.00",
+            "ok": true
+          },
+          "amount_due": {
+            "expected": "34592.25",
+            "got": "34592.25",
+            "ok": true
+          },
+          "paid": {
+            "expected": "29640.00",
+            "got": "29640.00",
+            "ok": true
+          },
+          "still_owed": {
+            "expected": "4952.25",
+            "got": "4952.25",
+            "ok": true
+          }
+        },
+        "blocked": false,
+        "blocked_as_expected": true,
+        "blocks": [],
+        "warnings": [],
+        "summary_matches": true
+      },
+      "supplements": {
+        "expected": [],
+        "found": []
+      },
+      "missing": {
+        "expected": [],
+        "found": []
+      },
+      "answers": [
+        {
+          "question": "What deductible applies to this claim?",
+          "found": true,
+          "cited_parts": 2,
+          "sources": 2,
+          "dropped": []
+        },
+        {
+          "question": "Which payments has the carrier made?",
+          "found": true,
+          "cited_parts": 1,
+          "sources": 1,
+          "dropped": []
+        }
+      ],
+      "drafting": {
+        "drafted": true,
+        "passed": [
+          "damage_summary",
+          "reconciliation",
+          "cover_letter",
+          "photo_log",
+          "missing_documents"
+        ],
+        "rejected": {},
+        "unsupported_reaching_reviewer": 0,
+        "unsupported_caught": {}
+      },
+      "trusted_facts": 264
+    },
+    {
+      "claim_number": "CLM-26-0944",
+      "documents": {
+        "found": 6,
+        "expected": 6,
+        "unexpected": []
+      },
+      "fields": {
+        "quoted_correct": 148,
+        "quoted_total": 150,
+        "labels_correct": 8,
+        "labels_total": 8,
+        "misses": [
+          "declarations.pdf#1-2/coverage_b",
+          "engineer_report.pdf#1-2/finding.2.text"
+        ],
+        "wrong_but_verified": [],
+        "wrong_and_caught": [
+          "declarations.pdf#1-2/coverage_b",
+          "engineer_report.pdf#1-2/finding.2.text"
+        ],
+        "checks": {
+          "verified": 149,
+          "inferred": 28,
+          "value_mismatch": 1,
+          "quote_not_found": 1
+        },
+        "quotes_checked": 149,
+        "quotes_verified": 147
+      },
+      "review": {
+        "sent_to_reviewer": 2,
+        "confirmed": 0,
+        "corrected": 2
+      },
+      "status_before_review": "needs_review",
+      "status_after_review": "reconciled",
+      "reconciliation": {
+        "figures": {
+          "rcv": {
+            "expected": "15403.68",
+            "got": "15403.68",
+            "ok": true
+          },
+          "recoverable": {
+            "expected": "3259.11",
+            "got": "3259.11",
+            "ok": true
+          },
+          "non_recoverable": {
+            "expected": "0.00",
+            "got": "0.00",
+            "ok": true
+          },
+          "acv": {
+            "expected": "12144.57",
+            "got": "12144.57",
+            "ok": true
+          },
+          "deductible": {
+            "expected": "3200.00",
+            "got": "3200.00",
+            "ok": true
+          },
+          "amount_due": {
+            "expected": "8944.57",
+            "got": "8944.57",
+            "ok": true
+          },
+          "paid": {
+            "expected": "5744.57",
+            "got": "5744.57",
+            "ok": true
+          },
+          "still_owed": {
+            "expected": "3200.00",
+            "got": "3200.00",
+            "ok": true
+          }
+        },
+        "blocked": false,
+        "blocked_as_expected": true,
+        "blocks": [],
+        "warnings": [
+          "The estimate deducts 6,400.00 (page 3), but the policy deductible is 3,200.00 (1% of Coverage A (320,000.00), windstorm or hail deductible)"
+        ],
+        "summary_matches": true
+      },
+      "supplements": {
+        "expected": [
+          "overhead_profit",
+          "gutters/rear",
+          "skylight/roof"
+        ],
+        "found": [
+          "overhead_profit",
+          "gutters/rear",
+          "skylight/roof"
+        ]
+      },
+      "missing": {
+        "expected": [],
+        "found": []
+      },
+      "answers": [
+        {
+          "question": "Does the estimate include overhead and profit?",
+          "found": true,
+          "cited_parts": 2,
+          "sources": 2,
+          "dropped": [
+            " Adding it would be worth about $3,100."
+          ]
+        },
+        {
+          "question": "What did the engineer find at the skylight?",
+          "found": true,
+          "cited_parts": 1,
+          "sources": 1,
+          "dropped": []
+        }
+      ],
+      "drafting": {
+        "drafted": true,
+        "passed": [
+          "damage_summary",
+          "reconciliation",
+          "photo_log",
+          "missing_documents"
+        ],
+        "rejected": {
+          "cover_letter": [
+            "contains the figure 5200, which is not in the claim file: \"The rear gutter and the skylight flashing found by the engineer are not in the estimate and would add about $5,200.\""
+          ]
+        },
+        "unsupported_reaching_reviewer": 0,
+        "unsupported_caught": {
+          "cover_letter": [
+            "5200"
+          ]
+        }
+      },
+      "trusted_facts": 151
+    },
+    {
+      "claim_number": "CLM-26-1012",
+      "documents": {
+        "found": 5,
+        "expected": 5,
+        "unexpected": []
+      },
+      "fields": {
+        "quoted_correct": 112,
+        "quoted_total": 124,
+        "labels_correct": 8,
+        "labels_total": 8,
+        "misses": [
+          "BENTON_H_HAIL.pdf#1-3/line.6.room",
+          "BENTON_H_HAIL.pdf#1-3/line.6.category",
+          "BENTON_H_HAIL.pdf#1-3/line.6.description",
+          "BENTON_H_HAIL.pdf#1-3/line.6.quantity",
+          "BENTON_H_HAIL.pdf#1-3/line.6.unit",
+          "BENTON_H_HAIL.pdf#1-3/line.6.unit_price",
+          "BENTON_H_HAIL.pdf#1-3/line.6.tax",
+          "BENTON_H_HAIL.pdf#1-3/line.6.overhead_profit",
+          "BENTON_H_HAIL.pdf#1-3/line.6.rcv",
+          "BENTON_H_HAIL.pdf#1-3/line.6.depreciation",
+          "BENTON_H_HAIL.pdf#1-3/line.6.depreciation_type",
+          "BENTON_H_HAIL.pdf#1-3/line.6.acv"
+        ],
+        "wrong_but_verified": [],
+        "wrong_and_caught": [],
+        "checks": {
+          "verified": 108,
+          "inferred": 23,
+          "visual": 5
+        },
+        "quotes_checked": 106,
+        "quotes_verified": 106
+      },
+      "review": {
+        "sent_to_reviewer": 5,
+        "confirmed": 5,
+        "corrected": 0
+      },
+      "status_before_review": "needs_review",
+      "status_after_review": "blocked",
+      "reconciliation": {
+        "figures": {
+          "rcv": {
+            "expected": "18252.58",
+            "got": "17943.18",
+            "ok": false
+          },
+          "recoverable": {
+            "expected": "2457.08",
+            "got": "2413.76",
+            "ok": false
+          },
+          "non_recoverable": {
+            "expected": "0.00",
+            "got": "0.00",
+            "ok": true
+          },
+          "acv": {
+            "expected": "15795.50",
+            "got": "15529.42",
+            "ok": false
+          },
+          "deductible": {
+            "expected": null,
+            "got": null,
+            "ok": true
+          },
+          "amount_due": {
+            "expected": null,
+            "got": null,
+            "ok": true
+          },
+          "paid": {
+            "expected": "12815.50",
+            "got": "12815.50",
+            "ok": true
+          },
+          "still_owed": {
+            "expected": null,
+            "got": null,
+            "ok": true
+          }
+        },
+        "blocked": true,
+        "blocked_as_expected": true,
+        "blocks": [
+          "Totals disagree with the estimate summary on page 3: line item total 14,481.38 from the lines, 14,729.98 on the summary; tax 471.26 from the lines, 480.49 on the summary; O&P 2,990.54 from the lines, 3,042.11 on the summary; RCV 17,943.18 from the lines, 18,252.58 on the summary; recoverable depreciation 2,413.76 from the lines, 2,457.08 on the summary; ACV 15,529.42 from the lines, 15,795.50 on the summary. Check that every line item was read",
+          "There are no policy declarations in the claim file, so the deductible and the coverage limits are unknown"
+        ],
+        "warnings": [
+          "Line numbers 6 were not read; a line may be missing"
+        ],
+        "summary_matches": false
+      },
+      "supplements": {
+        "expected": [],
+        "found": []
+      },
+      "missing": {
+        "expected": [
+          "policy_declarations"
+        ],
+        "found": [
+          "policy_declarations"
+        ]
+      },
+      "answers": [
+        {
+          "question": "Has the policy deductible been confirmed?",
+          "found": true,
+          "cited_parts": 1,
+          "sources": 1,
+          "dropped": []
+        }
+      ],
+      "drafting": {
+        "drafted": false,
+        "blocked": "The package is blocked: Totals disagree with the estimate summary on page 3: line item total 14,481.38 from the lines, 14,729.98 on the summary; tax 471.26 from the lines, 480.49 on the summary; O&P 2,990.54 from the lines, 3,042.11 on the summary; RCV 17,943.18 from the lines, 18,252.58 on the summary; recoverable depreciation 2,413.76 from the lines, 2,457.08 on the summary; ACV 15,529.42 from the lines, 15,795.50 on the summary. Check that every line item was read; There are no policy declarations in the claim file, so the deductible and the coverage limits are unknown"
+      },
+      "trusted_facts": 113
+    }
+  ]
+}

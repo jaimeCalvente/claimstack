@@ -1,0 +1,65 @@
+{
+  "key": "CLM-26-0871/extract/carrier_documents.pdf#3-4",
+  "step": "extract",
+  "requested_model": "claude-opus-5-5",
+  "model": "claude-opus-5-5",
+  "source": "hand-written",
+  "stop_reason": "end_turn",
+  "usage": null,
+  "output": {
+    "author": {
+      "value": "Ravi Patel, P.E.",
+      "page": 2,
+      "quote": "Ravi Patel, P.E."
+    },
+    "report_date": {
+      "value": "2026-09-18",
+      "page": 1,
+      "quote": "September 18, 2026"
+    },
+    "date_of_loss": {
+      "value": "2026-09-03",
+      "page": 1,
+      "quote": "Reported date of loss: September 3, 2026"
+    },
+    "cause_of_loss": {
+      "value": "hail",
+      "page": 2,
+      "quote": "caused by hail on or about September 3, 2026."
+    },
+    "findings": [
+      {
+        "text": "Hail impacts of 1 to 1.5 inches were found on all slopes, with 8 to 12 bruises per 10 by 10 foot test square.",
+        "component": "roof covering",
+        "location": "roof",
+        "is_damage": true,
+        "page": 1,
+        "quote": "Hail impacts of 1 to 1.5 inches were found on all slopes, with 8 to 12 bruises per 10 by 10 foot test square."
+      },
+      {
+        "text": "Metal turtle vents and pipe jack flashings show hail dents consistent with the same storm.",
+        "component": "vents",
+        "location": "roof",
+        "is_damage": true,
+        "page": 1,
+        "quote": "Metal turtle vents and pipe jack flashings show hail dents consistent with the same storm."
+      },
+      {
+        "text": "Aluminium gutters and downspouts are dented along the front and right elevations.",
+        "component": "gutters",
+        "location": "all",
+        "is_damage": true,
+        "page": 1,
+        "quote": "Aluminium gutters and downspouts are dented along the front and right elevations."
+      },
+      {
+        "text": "Three fiber cement lap boards on the front elevation are cracked at impact points.",
+        "component": "siding",
+        "location": "front",
+        "is_damage": true,
+        "page": 1,
+        "quote": "Three fiber cement lap boards on the front elevation are cracked at impact points."
+      }
+    ]
+  }
+}

@@ -1,0 +1,326 @@
+{
+  "key": "CLM-26-0871/draft/package",
+  "step": "draft",
+  "requested_model": "claude-opus-5-5",
+  "model": "claude-opus-5-5",
+  "source": "hand-written",
+  "stop_reason": "end_turn",
+  "usage": null,
+  "output": {
+    "sections": [
+      {
+        "kind": "cover_letter",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Dear Sir or Madam,",
+                "factual": false,
+                "sources": []
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Re: claim {{claim_number}}, insured {{insured}}, {{property_address}}.",
+                "factual": true,
+                "sources": [
+                  {
+                    "document_id": "WHITAKER_J_HAIL.pdf#1-4",
+                    "page": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "We enclose the claim package for the {{cause_of_loss}} damage of {{date_of_loss}} at the insured property.",
+                "factual": true,
+                "sources": [
+                  {
+                    "document_id": "WHITAKER_J_HAIL.pdf#1-4",
+                    "page": 1
+                  }
+                ]
+              },
+              {
+                "text": "The estimate gives a replacement cost value of {{rcv_total}} and an actual cash value of {{acv_total}}.",
+                "factual": true,
+                "sources": [
+                  {
+                    "document_id": "WHITAKER_J_HAIL.pdf#1-4",
+                    "page": 4
+                  },
+                  {
+                    "document_id": "reconciliation",
+                    "page": 0
+                  }
+                ]
+              },
+              {
+                "text": "Under policy {{policy_number}} the deductible is {{deductible}}, which is {{deductible_basis}}.",
+                "factual": true,
+                "sources": [
+                  {
+                    "document_id": "carrier_documents.pdf#1-2",
+                    "page": 1
+                  },
+                  {
+                    "document_id": "reconciliation",
+                    "page": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Payments received so far total {{paid_to_date}}, so {{amount_outstanding}} is still owed on the actual cash value.",
+                "factual": true,
+                "sources": [
+                  {
+                    "document_id": "payments.csv#1-1",
+                    "page": 1
+                  },
+                  {
+                    "document_id": "reconciliation",
+                    "page": 0
+                  }
+                ]
+              },
+              {
+                "text": "Recoverable depreciation of {{recoverable_depreciation}} becomes payable once the repairs are complete.",
+                "factual": true,
+                "sources": [
+                  {
+                    "document_id": "WHITAKER_J_HAIL.pdf#1-4",
+                    "page": 4
+                  },
+                  {
+                    "document_id": "reconciliation",
+                    "page": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Please contact us if you need anything further to process this payment.",
+                "factual": false,
+                "sources": []
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Yours sincerely,",
+                "factual": false,
+                "sources": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "damage_summary",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Roof: hail damaged the shingles on all slopes and dented the vents and flashings, so the roof covering, underlayment, flashings and vents are replaced, at a replacement cost of {{room_rcv:Roof}}.",
+                "factual": true,
+                "sources": [
+                  {
+                    "document_id": "carrier_documents.pdf#3-4",
+                    "page": 3
+                  },
+                  {
+                    "document_id": "WHITAKER_J_HAIL.pdf#1-4",
+                    "page": 2
+                  },
+                  {
+                    "document_id": "reconciliation",
+                    "page": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Gutters: the dented gutters and downspouts are replaced, at a replacement cost of {{room_rcv:Gutters}}.",
+                "factual": true,
+                "sources": [
+                  {
+                    "document_id": "carrier_documents.pdf#3-4",
+                    "page": 3
+                  },
+                  {
+                    "document_id": "WHITAKER_J_HAIL.pdf#1-4",
+                    "page": 2
+                  },
+                  {
+                    "document_id": "reconciliation",
+                    "page": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Front elevation: cracked fiber cement lap boards are replaced and the siding repainted, at a replacement cost of {{room_rcv:Front Elevation}}.",
+                "factual": true,
+                "sources": [
+                  {
+                    "document_id": "carrier_documents.pdf#3-4",
+                    "page": 3
+                  },
+                  {
+                    "document_id": "WHITAKER_J_HAIL.pdf#1-4",
+                    "page": 3
+                  },
+                  {
+                    "document_id": "reconciliation",
+                    "page": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Right elevation: torn window screens are replaced, at a replacement cost of {{room_rcv:Right Elevation}}.",
+                "factual": true,
+                "sources": [
+                  {
+                    "document_id": "field_notes_scan.pdf#1-1",
+                    "page": 1
+                  },
+                  {
+                    "document_id": "WHITAKER_J_HAIL.pdf#1-4",
+                    "page": 3
+                  },
+                  {
+                    "document_id": "reconciliation",
+                    "page": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Rear elevation: split fence pickets are replaced, at a replacement cost of {{room_rcv:Rear Elevation}}.",
+                "factual": true,
+                "sources": [
+                  {
+                    "document_id": "field_notes_scan.pdf#1-1",
+                    "page": 1
+                  },
+                  {
+                    "document_id": "WHITAKER_J_HAIL.pdf#1-4",
+                    "page": 3
+                  },
+                  {
+                    "document_id": "reconciliation",
+                    "page": 0
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "photo_log",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The {{photo:IMG_0412.jpg}} shows hail bruising inside a marked test square on the roof, and supports {{line:1}}, {{line:2}} and {{line:3}}.",
+                "factual": true,
+                "sources": [
+                  {
+                    "document_id": "IMG_0412.jpg#1-1",
+                    "page": 1
+                  },
+                  {
+                    "document_id": "WHITAKER_J_HAIL.pdf#1-4",
+                    "page": 2
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The {{photo:IMG_0415.jpg}} shows a dented aluminium gutter, and supports {{line:13}}.",
+                "factual": true,
+                "sources": [
+                  {
+                    "document_id": "IMG_0415.jpg#1-1",
+                    "page": 1
+                  },
+                  {
+                    "document_id": "WHITAKER_J_HAIL.pdf#1-4",
+                    "page": 2
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The {{photo:IMG_0419.jpg}} shows cracked lap boards beside the front door, and supports {{line:14}} and {{line:15}}.",
+                "factual": true,
+                "sources": [
+                  {
+                    "document_id": "IMG_0419.jpg#1-1",
+                    "page": 1
+                  },
+                  {
+                    "document_id": "WHITAKER_J_HAIL.pdf#1-4",
+                    "page": 3
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "missing_documents",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "All the documents the package needs are in the claim file: the estimate, the policy declarations, the reports, the photos and the payment records.",
+                "factual": true,
+                "sources": [
+                  {
+                    "document_id": "document_index",
+                    "page": 0
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

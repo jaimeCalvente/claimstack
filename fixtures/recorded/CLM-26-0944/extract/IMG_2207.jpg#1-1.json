@@ -1,0 +1,19 @@
+{
+  "key": "CLM-26-0944/extract/IMG_2207.jpg#1-1",
+  "step": "extract",
+  "requested_model": "claude-opus-5-5",
+  "model": "claude-opus-5-5",
+  "source": "hand-written",
+  "stop_reason": "end_turn",
+  "usage": null,
+  "output": {
+    "caption": "Creased and lifted 3 tab shingles.",
+    "location": "roof",
+    "component": "roof covering",
+    "damage_type": "wind creasing",
+    "lines": [
+      1,
+      2
+    ]
+  }
+}

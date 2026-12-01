@@ -1,0 +1,23 @@
+{
+  "key": "CLM-26-0871/answer/which-payments-has-the-carrier-made",
+  "step": "answer",
+  "requested_model": "claude-opus-5-5",
+  "model": "claude-opus-5-5",
+  "source": "hand-written",
+  "stop_reason": "end_turn",
+  "usage": null,
+  "content": [
+    {
+      "text": "One payment is on file: check 50214 from Lone Prairie Mutual, dated 09/26/2026, for 29,640.00.",
+      "citations": [
+        {
+          "document_index": 1,
+          "document_title": "payments.csv, page 1",
+          "cited_text": "09/26/2026,Lone Prairie Mutual,Jordan Whitaker and Northside Home Lending,\"29,640.00\",CLM-26-0871-P1,50214,\"ACV payment, dwelling\"",
+          "start_block_index": 1,
+          "end_block_index": 2
+        }
+      ]
+    }
+  ]
+}

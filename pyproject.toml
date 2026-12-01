@@ -1,0 +1,32 @@
+[project]
+name = "claimstack"
+version = "0.1.0"
+description = "Property insurance claim documents into a checked, carrier-ready claim package"
+requires-python = ">=3.14"
+dependencies = [
+    "anthropic==2.14.0",
+    "fastapi==0.165.0",
+    "uvicorn==0.55.0",
+    "pydantic==2.14.4",
+    "python-multipart==0.0.34",
+    "pypdf==7.2.0",
+    "pypdfium2==5.15.2",
+    "pillow==13.0.0",
+    "reportlab==5.1.2",
+    "mcp==2.3.0",
+    "claude-agent-sdk==0.2.189",
+]
+
+[project.optional-dependencies]
+# Google Drive, Gmail and Sheets connectors. Not needed for the demo, the tests or CI.
+google = [
+    "google-api-python-client==2.202.0",
+    "google-auth==2.63.1",
+]
+
+[dependency-groups]
+dev = [
+    "pytest==9.2.0",
+    "httpx==0.29.0",
+    "ruff==0.17.6",
+]

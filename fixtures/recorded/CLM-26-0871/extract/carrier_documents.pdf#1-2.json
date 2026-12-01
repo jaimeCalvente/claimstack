@@ -1,0 +1,76 @@
+{
+  "key": "CLM-26-0871/extract/carrier_documents.pdf#1-2",
+  "step": "extract",
+  "requested_model": "claude-opus-5-5",
+  "model": "claude-opus-5-5",
+  "source": "hand-written",
+  "stop_reason": "end_turn",
+  "usage": null,
+  "output": {
+    "policy_number": {
+      "value": "LPM-HO-4471902",
+      "page": 1,
+      "quote": "Policy number: LPM-HO-4471902"
+    },
+    "insured": {
+      "value": "Jordan Whitaker",
+      "page": 1,
+      "quote": "Named insured: Jordan Whitaker"
+    },
+    "property_address": {
+      "value": "418 Larkspur Lane, Plano, TX 75023",
+      "page": 1,
+      "quote": "Residence premises: 418 Larkspur Lane, Plano, TX 75023"
+    },
+    "period_start": {
+      "value": "2026-03-15",
+      "page": 1,
+      "quote": "Policy period: From 03/15/2026 to 03/15/2027 12:01 a.m. standard time"
+    },
+    "period_end": {
+      "value": "2027-03-15",
+      "page": 1,
+      "quote": "Policy period: From 03/15/2026 to 03/15/2027 12:01 a.m. standard time"
+    },
+    "coverage_a": {
+      "value": "385,000.00",
+      "page": 1,
+      "quote": "Coverage A - Dwelling $385,000.00"
+    },
+    "coverage_b": {
+      "value": "38,500.00",
+      "page": 1,
+      "quote": "Coverage B - Other Structures $38,500.00"
+    },
+    "coverage_c": {
+      "value": "192,500.00",
+      "page": 1,
+      "quote": "Coverage C - Personal Property $192,500.00"
+    },
+    "coverage_d": {
+      "value": "77,000.00",
+      "page": 1,
+      "quote": "Coverage D - Loss of Use $77,000.00"
+    },
+    "deductible_all_peril": {
+      "value": "2,500.00",
+      "page": 1,
+      "quote": "All other perils deductible $2,500.00"
+    },
+    "deductible_wind_hail_pct": {
+      "value": "1",
+      "page": 1,
+      "quote": "Windstorm or hail deductible: 1% of Coverage A $3,850.00"
+    },
+    "deductible_wind_hail_amount": {
+      "value": "3,850.00",
+      "page": 1,
+      "quote": "Windstorm or hail deductible: 1% of Coverage A $3,850.00"
+    },
+    "mortgagee": {
+      "value": "Northside Home Lending",
+      "page": 1,
+      "quote": "Mortgagee: Northside Home Lending, its successors and assigns"
+    }
+  }
+}

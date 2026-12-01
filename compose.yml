@@ -1,0 +1,25 @@
+# Local demo: the Claimstack reviewer desk and API on http://127.0.0.1:8170, with the sample claims loaded
+# and the demo claim part of the way through review.
+# Run: docker compose up --build
+# It replays recorded Claude responses, so it needs no key. To read new documents with Claude, set
+# CLAIMSTACK_CLAUDE=anthropic and ANTHROPIC_API_KEY in your shell first; real calls cost money.
+name: claimstack
+services:
+  claimstack:
+    build: .
+    environment:
+      CLAIMSTACK_DATA_DIR: /data
+      CLAIMSTACK_SEED: demo
+      CLAIMSTACK_REVIEWER: "${CLAIMSTACK_REVIEWER:-Elena Ruiz}"
+      CLAIMSTACK_REFERENCE_DIR: /app/samples/reference
+      CLAIMSTACK_CLAUDE: "${CLAIMSTACK_CLAUDE:-recorded}"
+      CLAIMSTACK_MODEL: "${CLAIMSTACK_MODEL:-claude-opus-5-5}"
+      ANTHROPIC_API_KEY: "${ANTHROPIC_API_KEY:-}"
+    ports:
+      - "127.0.0.1:${CLAIMSTACK_PORT:-8170}:8170"
+    volumes:
+      - claimstack-data:/data
+    security_opt:
+      - no-new-privileges:true
+volumes:
+  claimstack-data:

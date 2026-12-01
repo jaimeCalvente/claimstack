@@ -1,0 +1,12 @@
+target-version = "py314"
+line-length = 120
+
+[lint]
+extend-select = ["B", "I", "UP"]
+
+[lint.isort]
+combine-as-imports = true
+
+[lint.flake8-bugbear]
+# FastAPI resolves these per request; they are not shared mutable defaults.
+extend-immutable-calls = ["fastapi.Depends", "fastapi.File", "fastapi.Form"]

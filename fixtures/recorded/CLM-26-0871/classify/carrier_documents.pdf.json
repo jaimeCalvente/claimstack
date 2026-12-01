@@ -1,0 +1,25 @@
+{
+  "key": "CLM-26-0871/classify/carrier_documents.pdf",
+  "step": "classify",
+  "requested_model": "claude-opus-5-5",
+  "model": "claude-opus-5-5",
+  "source": "hand-written",
+  "stop_reason": "end_turn",
+  "usage": null,
+  "output": {
+    "documents": [
+      {
+        "kind": "policy_declarations",
+        "title": "Homeowners policy declarations, LPM-HO-4471902",
+        "first_page": 1,
+        "last_page": 2
+      },
+      {
+        "kind": "report",
+        "title": "Engineer's report, Ravi Patel, P.E., September 18, 2026",
+        "first_page": 3,
+        "last_page": 4
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "key": "CLM-26-1012/answer/has-the-policy-deductible-been-confirmed",
+  "step": "answer",
+  "requested_model": "claude-opus-5-5",
+  "model": "claude-opus-5-5",
+  "source": "hand-written",
+  "stop_reason": "end_turn",
+  "usage": null,
+  "content": [
+    {
+      "text": "No. The field inspection report says the policy declarations were not in the file and the deductible has not been confirmed.",
+      "citations": [
+        {
+          "document_index": 0,
+          "document_title": "inspection_report.pdf, page 1",
+          "cited_text": "Policy declarations were not in the file at the time of inspection; the deductible has not been",
+          "start_block_index": 10,
+          "end_block_index": 11
+        }
+      ]
+    }
+  ]
+}

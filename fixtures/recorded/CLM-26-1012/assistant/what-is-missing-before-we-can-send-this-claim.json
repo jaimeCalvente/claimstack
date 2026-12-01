@@ -1,0 +1,24 @@
+{
+  "key": "CLM-26-1012/assistant/what-is-missing-before-we-can-send-this-claim",
+  "step": "assistant",
+  "question": "What is missing before we can send this claim?",
+  "requested_model": "claude-opus-5-5",
+  "source": "hand-written",
+  "steps": [
+    {
+      "tool": "get_missing_documents",
+      "input": {
+        "claim_number": "CLM-26-1012"
+      }
+    },
+    {
+      "tool": "get_reconciliation",
+      "input": {
+        "claim_number": "CLM-26-1012"
+      }
+    },
+    {
+      "text": "The policy declarations are missing, so the deductible and the coverage limits are unknown [reconciliation]. The estimate's line items also add up to less than its summary page, so a line may not have been read [BENTON_H_HAIL.pdf#1-3 p.3]. The field inspection report says the deductible has not been confirmed [inspection_report.pdf#1-1 p.1]."
+    }
+  ]
+}

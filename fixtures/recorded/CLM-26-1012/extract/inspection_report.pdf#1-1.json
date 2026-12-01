@@ -1,0 +1,49 @@
+{
+  "key": "CLM-26-1012/extract/inspection_report.pdf#1-1",
+  "step": "extract",
+  "requested_model": "claude-opus-5-5",
+  "model": "claude-opus-5-5",
+  "source": "hand-written",
+  "stop_reason": "end_turn",
+  "usage": null,
+  "output": {
+    "author": {
+      "value": "Dana Reyes",
+      "page": 1,
+      "quote": "Inspected: 10/09/2026 by Dana Reyes"
+    },
+    "report_date": {
+      "value": "2026-10-09",
+      "page": 1,
+      "quote": "Inspected: 10/09/2026 by Dana Reyes"
+    },
+    "date_of_loss": {
+      "value": "2026-10-02",
+      "page": 1,
+      "quote": "Date of loss: 10/02/2026"
+    },
+    "cause_of_loss": {
+      "value": "hail",
+      "page": 1,
+      "quote": "Cause of loss: Hail"
+    },
+    "findings": [
+      {
+        "text": "Hail bruising with granule loss on all four slopes, 9 to 11 hits per test square.",
+        "component": "roof covering",
+        "location": "roof",
+        "is_damage": true,
+        "page": 1,
+        "quote": "Hail bruising with granule loss on all four slopes, 9 to 11 hits per test square."
+      },
+      {
+        "text": "Gutters dented on every elevation.",
+        "component": "gutters",
+        "location": "all",
+        "is_damage": true,
+        "page": 1,
+        "quote": "Gutters dented on every elevation."
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "key": "CLM-26-1012/classify/inspection_report.pdf",
+  "step": "classify",
+  "requested_model": "claude-opus-5-5",
+  "model": "claude-opus-5-5",
+  "source": "hand-written",
+  "stop_reason": "end_turn",
+  "usage": null,
+  "output": {
+    "documents": [
+      {
+        "kind": "report",
+        "title": "Field inspection report, Dana Reyes, October 9, 2026",
+        "first_page": 1,
+        "last_page": 1
+      }
+    ]
+  }
+}
