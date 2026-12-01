@@ -1,0 +1,77 @@
+{
+  "key": "CLM-26-0944/extract/declarations.pdf#1-2",
+  "step": "extract",
+  "requested_model": "claude-opus-5-5",
+  "model": "claude-opus-5-5",
+  "source": "hand-written",
+  "stop_reason": "end_turn",
+  "usage": null,
+  "output": {
+    "policy_number": {
+      "value": "LPM-HO-5208813",
+      "page": 1,
+      "quote": "Policy number: LPM-HO-5208813"
+    },
+    "insured": {
+      "value": "Renee Castillo",
+      "page": 1,
+      "quote": "Named insured: Renee Castillo"
+    },
+    "property_address": {
+      "value": "72 Brookhollow Drive, McKinney, TX 75070",
+      "page": 1,
+      "quote": "Residence premises: 72 Brookhollow Drive, McKinney, TX 75070"
+    },
+    "period_start": {
+      "value": "2026-06-01",
+      "page": 1,
+      "quote": "Policy period: From 06/01/2026 to 06/01/2027 12:01 a.m. standard time"
+    },
+    "period_end": {
+      "value": "2027-06-01",
+      "page": 1,
+      "quote": "Policy period: From 06/01/2026 to 06/01/2027 12:01 a.m. standard time"
+    },
+    "coverage_a": {
+      "value": "320,000.00",
+      "page": 1,
+      "quote": "Coverage A - Dwelling $320,000.00"
+    },
+    "coverage_b": {
+      "value": "35,000.00",
+      "page": 1,
+      "quote": "Coverage B - Other Structures $32,000.00"
+    },
+    "coverage_c": {
+      "value": "160,000.00",
+      "page": 1,
+      "quote": "Coverage C - Personal Property $160,000.00"
+    },
+    "coverage_d": {
+      "value": "64,000.00",
+      "page": 1,
+      "quote": "Coverage D - Loss of Use $64,000.00"
+    },
+    "deductible_all_peril": {
+      "value": "2,500.00",
+      "page": 1,
+      "quote": "All other perils deductible $2,500.00"
+    },
+    "deductible_wind_hail_pct": {
+      "value": "1",
+      "page": 1,
+      "quote": "Windstorm or hail deductible: 1% of Coverage A $3,200.00"
+    },
+    "deductible_wind_hail_amount": {
+      "value": "3,200.00",
+      "page": 1,
+      "quote": "Windstorm or hail deductible: 1% of Coverage A $3,200.00"
+    },
+    "mortgagee": {
+      "value": "Collin County Savings",
+      "page": 1,
+      "quote": "Mortgagee: Collin County Savings, its successors and assigns"
+    }
+  },
+  "planted": "coverage_b says 35,000.00 but its quote says $32,000.00; the value check must catch it"
+}

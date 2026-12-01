@@ -1,0 +1,222 @@
+{
+  "key": "CLM-26-1012/extract/BENTON_H_HAIL.pdf#1-3",
+  "step": "extract",
+  "requested_model": "claude-opus-5-5",
+  "model": "claude-opus-5-5",
+  "source": "hand-written",
+  "stop_reason": "end_turn",
+  "usage": null,
+  "output": {
+    "claim_number": {
+      "value": "CLM-26-1012",
+      "page": 1,
+      "quote": "Claim number: CLM-26-1012"
+    },
+    "insured": {
+      "value": "Harold Benton",
+      "page": 1,
+      "quote": "Insured: Harold Benton"
+    },
+    "property_address": {
+      "value": "9 Cedar Ridge Court, Allen, TX 75013",
+      "page": 1,
+      "quote": "Property: 9 Cedar Ridge Court, Allen, TX 75013"
+    },
+    "policy_number": {
+      "value": "LPM-HO-3390275",
+      "page": 1,
+      "quote": "Policy number: LPM-HO-3390275"
+    },
+    "carrier": {
+      "value": "Lone Prairie Mutual",
+      "page": 1,
+      "quote": "Carrier: Lone Prairie Mutual"
+    },
+    "date_of_loss": {
+      "value": "2026-10-02",
+      "page": 1,
+      "quote": "Date of loss: 10/02/2026"
+    },
+    "cause_of_loss": {
+      "value": "Hail",
+      "page": 1,
+      "quote": "Type of loss: Hail"
+    },
+    "lines": [
+      {
+        "number": 1,
+        "room": "Roof",
+        "category": "RFG",
+        "description": "Tear off comp. shingles - Laminated",
+        "quantity": "24.10",
+        "unit": "SQ",
+        "unit_price": "74.18",
+        "tax": "0.00",
+        "overhead_profit": "357.55",
+        "rcv": "2,145.29",
+        "depreciation": "300.34",
+        "depreciation_type": "recoverable",
+        "acv": "1,844.95",
+        "component": "roof covering",
+        "page": 2,
+        "quote": "1 RFG Tear off comp. shingles - Laminated 24.10 SQ 74.18 0.00 357.55 2,145.29 (300.34) 1,844.95"
+      },
+      {
+        "number": 2,
+        "room": "Roof",
+        "category": "RFG",
+        "description": "Laminated - comp. shingle rfg. - w/out felt",
+        "quantity": "27.33",
+        "unit": "SQ",
+        "unit_price": "312.45",
+        "tax": "317.02",
+        "overhead_profit": "1,771.26",
+        "rcv": "10,627.54",
+        "depreciation": "1,487.86",
+        "depreciation_type": "recoverable",
+        "acv": "9,139.68",
+        "component": "roof covering",
+        "page": 2,
+        "quote": "2 RFG Laminated - comp. shingle rfg. - w/out felt 27.33 SQ 312.45 317.02 1,771.26 10,627.54 (1,487.86) 9,139.68"
+      },
+      {
+        "number": 3,
+        "room": "Roof",
+        "category": "RFG",
+        "description": "Roofing felt - synthetic underlayment",
+        "quantity": "24.10",
+        "unit": "SQ",
+        "unit_price": "41.62",
+        "tax": "37.24",
+        "overhead_profit": "208.06",
+        "rcv": "1,248.34",
+        "depreciation": "174.77",
+        "depreciation_type": "recoverable",
+        "acv": "1,073.57",
+        "component": "roof covering",
+        "page": 2,
+        "quote": "3 RFG Roofing felt - synthetic underlayment 24.10 SQ 41.62 37.24 208.06 1,248.34 (174.77) 1,073.57"
+      },
+      {
+        "number": 4,
+        "room": "Roof",
+        "category": "RFG",
+        "description": "Hip / Ridge cap - comp. shingles",
+        "quantity": "84.00",
+        "unit": "LF",
+        "unit_price": "8.74",
+        "tax": "27.26",
+        "overhead_profit": "152.28",
+        "rcv": "913.70",
+        "depreciation": "127.92",
+        "depreciation_type": "recoverable",
+        "acv": "785.78",
+        "component": "roof covering",
+        "page": 2,
+        "quote": "4 RFG Hip / Ridge cap - comp. shingles 84.00 LF 8.74 27.26 152.28 913.70 (127.92) 785.78"
+      },
+      {
+        "number": 5,
+        "room": "Roof",
+        "category": "RFG",
+        "description": "Roof vent - ridge vent - aluminum",
+        "quantity": "38.00",
+        "unit": "LF",
+        "unit_price": "11.65",
+        "tax": "16.44",
+        "overhead_profit": "91.83",
+        "rcv": "550.97",
+        "depreciation": "77.14",
+        "depreciation_type": "recoverable",
+        "acv": "473.83",
+        "component": "vents",
+        "page": 2,
+        "quote": "5 RFG Roof vent - ridge vent - aluminum 38.00 LF 11.65 16.44 91.83 550.97 (77.14) 473.83"
+      },
+      {
+        "number": 7,
+        "room": "Gutters",
+        "category": "GTR",
+        "description": "Gutter / downspout - aluminum - up to 5\"",
+        "quantity": "148.00",
+        "unit": "LF",
+        "unit_price": "10.86",
+        "tax": "59.67",
+        "overhead_profit": "333.39",
+        "rcv": "2,000.34",
+        "depreciation": "200.03",
+        "depreciation_type": "recoverable",
+        "acv": "1,800.31",
+        "component": "gutters",
+        "page": 2,
+        "quote": "7 GTR Gutter / downspout - aluminum - up to 5\" 148.00 LF 10.86 59.67 333.39 2,000.34 (200.03) 1,800.31"
+      },
+      {
+        "number": 8,
+        "room": "Right Elevation",
+        "category": "WDW",
+        "description": "Window screen, 10 - 16 SF",
+        "quantity": "6.00",
+        "unit": "EA",
+        "unit_price": "61.20",
+        "tax": "13.63",
+        "overhead_profit": "76.17",
+        "rcv": "457.00",
+        "depreciation": "45.70",
+        "depreciation_type": "recoverable",
+        "acv": "411.30",
+        "component": "screens",
+        "page": 2,
+        "quote": "8 WDW Window screen, 10 - 16 SF 6.00 EA 61.20 13.63 76.17 457.00 (45.70) 411.30"
+      }
+    ],
+    "summary": {
+      "line_item_total": {
+        "value": "14,729.98",
+        "page": 3,
+        "quote": "Line Item Total 14,729.98"
+      },
+      "tax": {
+        "value": "480.49",
+        "page": 3,
+        "quote": "Material Sales Tax 480.49"
+      },
+      "overhead_profit": {
+        "value": "3,042.11",
+        "page": 3,
+        "quote": "Overhead & Profit 3,042.11"
+      },
+      "rcv": {
+        "value": "18,252.58",
+        "page": 3,
+        "quote": "Replacement Cost Value 18,252.58"
+      },
+      "recoverable_depreciation": {
+        "value": "2,457.08",
+        "page": 3,
+        "quote": "Less Recoverable Depreciation (2,457.08)"
+      },
+      "non_recoverable_depreciation": {
+        "value": "0.00",
+        "page": 3,
+        "quote": "Less Non-recoverable Depreciation <0.00>"
+      },
+      "acv": {
+        "value": "15,795.50",
+        "page": 3,
+        "quote": "Actual Cash Value 15,795.50"
+      },
+      "deductible": {
+        "value": "2,980.00",
+        "page": 3,
+        "quote": "Less Deductible (1% wind/hail) (2,980.00)"
+      },
+      "net_claim": {
+        "value": "12,815.50",
+        "page": 3,
+        "quote": "Net Claim 12,815.50"
+      }
+    }
+  },
+  "planted": "line 6 (Flashing - pipe jack) is missing, so the lines add up to less than the summary page"
+}

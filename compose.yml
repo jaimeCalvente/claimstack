@@ -1,0 +1,25 @@
+# Local demo: the Claimfile reviewer desk and API on http://127.0.0.1:8170, with the sample claims loaded
+# and the demo claim part of the way through review.
+# Run: docker compose up --build
+# It replays recorded Claude responses, so it needs no key. To read new documents with Claude, set
+# CLAIMFILE_CLAUDE=anthropic and ANTHROPIC_API_KEY in your shell first; real calls cost money.
+name: claimfile
+services:
+  claimfile:
+    build: .
+    environment:
+      CLAIMFILE_DATA_DIR: /data
+      CLAIMFILE_SEED: demo
+      CLAIMFILE_REVIEWER: "${CLAIMFILE_REVIEWER:-Elena Ruiz}"
+      CLAIMFILE_REFERENCE_DIR: /app/samples/reference
+      CLAIMFILE_CLAUDE: "${CLAIMFILE_CLAUDE:-recorded}"
+      CLAIMFILE_MODEL: "${CLAIMFILE_MODEL:-claude-opus-5-5}"
+      ANTHROPIC_API_KEY: "${ANTHROPIC_API_KEY:-}"
+    ports:
+      - "127.0.0.1:${CLAIMFILE_PORT:-8170}:8170"
+    volumes:
+      - claimfile-data:/data
+    security_opt:
+      - no-new-privileges:true
+volumes:
+  claimfile-data:

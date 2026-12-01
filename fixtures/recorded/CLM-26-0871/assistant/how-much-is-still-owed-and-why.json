@@ -1,0 +1,18 @@
+{
+  "key": "CLM-26-0871/assistant/how-much-is-still-owed-and-why",
+  "step": "assistant",
+  "question": "How much is still owed, and why?",
+  "requested_model": "claude-opus-5-5",
+  "source": "hand-written",
+  "steps": [
+    {
+      "tool": "get_reconciliation",
+      "input": {
+        "claim_number": "CLM-26-0871"
+      }
+    },
+    {
+      "text": "The carrier still owes $4,952.25 on the actual cash value [reconciliation]. The estimate's actual cash value is $38,442.25 [WHITAKER_J_HAIL.pdf#1-4 p.4], and the policy's 1% windstorm or hail deductible is $3,850.00 [carrier_documents.pdf#1-2 p.1]. One payment of $29,640.00 has been received [payments.csv#1-1 p.1]. Recoverable depreciation of $8,420.15 becomes payable once repairs are done [WHITAKER_J_HAIL.pdf#1-4 p.4]."
+    }
+  ]
+}

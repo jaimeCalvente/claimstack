@@ -1,0 +1,58 @@
+{
+  "key": "CLM-26-0944/extract/engineer_report.pdf#1-2",
+  "step": "extract",
+  "requested_model": "claude-opus-5-5",
+  "model": "claude-opus-5-5",
+  "source": "hand-written",
+  "stop_reason": "end_turn",
+  "usage": null,
+  "output": {
+    "author": {
+      "value": "Ravi Patel, P.E.",
+      "page": 2,
+      "quote": "Ravi Patel, P.E."
+    },
+    "report_date": {
+      "value": "2026-09-02",
+      "page": 1,
+      "quote": "September 2, 2026"
+    },
+    "date_of_loss": {
+      "value": "2026-08-18",
+      "page": 1,
+      "quote": "Reported date of loss: August 18, 2026"
+    },
+    "cause_of_loss": {
+      "value": "wind",
+      "page": 2,
+      "quote": "caused by wind on or about August 18, 2026."
+    },
+    "findings": [
+      {
+        "text": "Wind has creased and lifted 3 tab shingles on the south and west slopes; the shingles no longer seal.",
+        "component": "roof covering",
+        "location": "roof",
+        "is_damage": true,
+        "page": 1,
+        "quote": "Wind has creased and lifted 3 tab shingles on the south and west slopes; the shingles no longer seal."
+      },
+      {
+        "text": "The rear gutter has pulled away along its full length and both downspouts are missing.",
+        "component": "gutters",
+        "location": "rear",
+        "is_damage": true,
+        "page": 1,
+        "quote": "The rear gutter has pulled away along its full length and both downspouts are missing."
+      },
+      {
+        "text": "The step flashing around the kitchen skylight is bent and no longer sheds water.",
+        "component": "skylight",
+        "location": "roof",
+        "is_damage": true,
+        "page": 1,
+        "quote": "The step flashing around the kitchen skylight is bent and no longer sheds water."
+      }
+    ]
+  },
+  "planted": "finding 2 quotes words that are not on the page; the check must send it to a reviewer"
+}

@@ -1,0 +1,19 @@
+{
+  "key": "CLM-26-0871/classify/check_50214_scan.pdf",
+  "step": "classify",
+  "requested_model": "claude-opus-5-5",
+  "model": "claude-opus-5-5",
+  "source": "hand-written",
+  "stop_reason": "end_turn",
+  "usage": null,
+  "output": {
+    "documents": [
+      {
+        "kind": "payment_record",
+        "title": "Check 50214 from Lone Prairie Mutual, September 26, 2026",
+        "first_page": 1,
+        "last_page": 1
+      }
+    ]
+  }
+}

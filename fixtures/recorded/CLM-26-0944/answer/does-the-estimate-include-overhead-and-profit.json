@@ -1,0 +1,40 @@
+{
+  "key": "CLM-26-0944/answer/does-the-estimate-include-overhead-and-profit",
+  "step": "answer",
+  "requested_model": "claude-opus-5-5",
+  "model": "claude-opus-5-5",
+  "source": "hand-written",
+  "stop_reason": "end_turn",
+  "usage": null,
+  "content": [
+    {
+      "text": "No. The estimate summary shows overhead and profit of 0.00",
+      "citations": [
+        {
+          "document_index": 1,
+          "document_title": "CASTILLO_R_WIND.pdf, page 3",
+          "cited_text": "Overhead & Profit 0.00",
+          "start_block_index": 3,
+          "end_block_index": 4
+        }
+      ]
+    },
+    {
+      "text": ". Overhead and profit is normally included when the repair needs three or more trades.",
+      "citations": [
+        {
+          "document_index": 0,
+          "document_title": "supplement_guidelines.pdf, page 1",
+          "cited_text": "Overhead and profit is normally included when the repair needs three or more trades working in",
+          "start_block_index": 5,
+          "end_block_index": 6
+        }
+      ]
+    },
+    {
+      "text": " Adding it would be worth about $3,100.",
+      "citations": []
+    }
+  ],
+  "planted": "the last part states a figure with no citation; the answer check must drop it"
+}

@@ -1,0 +1,19 @@
+{
+  "key": "CLM-26-1012/extract/IMG_3301.jpg#1-1",
+  "step": "extract",
+  "requested_model": "claude-opus-5-5",
+  "model": "claude-opus-5-5",
+  "source": "hand-written",
+  "stop_reason": "end_turn",
+  "usage": null,
+  "output": {
+    "caption": "Hail bruises on laminated shingles.",
+    "location": "roof",
+    "component": "roof covering",
+    "damage_type": "hail impacts",
+    "lines": [
+      1,
+      2
+    ]
+  }
+}

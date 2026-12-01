@@ -1,0 +1,33 @@
+{
+  "key": "CLM-26-0944/assistant/draft-a-supplement-request-for-the-overhead-and-profit-and-t",
+  "step": "assistant",
+  "question": "Draft a supplement request for the overhead and profit and the rear gutter.",
+  "requested_model": "claude-opus-5-5",
+  "source": "hand-written",
+  "steps": [
+    {
+      "tool": "get_reconciliation",
+      "input": {
+        "claim_number": "CLM-26-0944"
+      }
+    },
+    {
+      "tool": "search_claim_file",
+      "input": {
+        "claim_number": "CLM-26-0944",
+        "query": "rear gutter downspout"
+      }
+    },
+    {
+      "tool": "save_draft_for_review",
+      "input": {
+        "title": "Supplement request: overhead and profit, rear gutter",
+        "body": "Re: claim CLM-26-0944, insured Renee Castillo.\n\nWe ask you to add two items to the estimate. First, overhead and profit: the repair needs four trades (roofing, gutters, siding and painting) and the estimate includes none (estimate, page 3). Second, the rear elevation gutter, which the engineer found pulled away from the fascia with two downspout sections detached (engineer's report, page 1); the estimate covers only the front gutter (estimate, page 2).\n\nPhotos and the engineer's report are enclosed."
+      }
+    },
+    {
+      "text": "I saved a supplement request for a reviewer to check; nothing has been sent. It asks for overhead and profit, which the estimate leaves out although the repair needs four trades [CASTILLO_R_WIND.pdf#1-3 p.3]. It also asks for the rear gutter, which the engineer found pulled away from the fascia [engineer_report.pdf#1-2 p.1]. Code estimates the overhead and profit at $3,080.74 [reconciliation]. That would bring the claim to about $21,000."
+    }
+  ],
+  "planted": "the last sentence states a figure with no citation; the citation check must remove it"
+}

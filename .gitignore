@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Runtime state: claim database, uploaded files, built packages
+data/
+*.db
+*.db-shm
+*.db-wal
+
+# Responses captured by a real recording run, until you have checked them
+fixtures/recorded-real/
+
+# Local settings
+.env
+!.env.example

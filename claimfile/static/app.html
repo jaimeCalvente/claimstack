@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Claimfile</title>
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/static/fonts/instrument-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/static/fonts/jetbrains-mono-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/static/css/app.css">
+  <script type="module" src="/static/js/main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#view">Skip to content</a>
+  <nav class="rail" aria-label="Main">
+    <a class="logo" href="/" aria-label="All claims"></a>
+    <a class="ri" data-nav="overview" aria-label="Claim overview"></a>
+    <a class="ri" data-nav="documents" aria-label="Documents"></a>
+    <a class="ri" data-nav="assistant" aria-label="Claim assistant"></a>
+    <a class="ri" data-nav="search" aria-label="Search the claim file"></a>
+    <span class="sp"></span>
+    <span class="av me" aria-label="Signed in reviewer"></span>
+  </nav>
+  <main id="view" class="wrap" tabindex="-1">
+    <p class="loading">Loading</p>
+  </main>
+  <div id="drawer" class="drawer" hidden></div>
+</body>
+</html>

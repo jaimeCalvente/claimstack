@@ -1,0 +1,257 @@
+{
+  "key": "CLM-26-0944/extract/CASTILLO_R_WIND.pdf#1-3",
+  "step": "extract",
+  "requested_model": "claude-opus-5-5",
+  "model": "claude-opus-5-5",
+  "source": "hand-written",
+  "stop_reason": "end_turn",
+  "usage": null,
+  "output": {
+    "claim_number": {
+      "value": "CLM-26-0944",
+      "page": 1,
+      "quote": "Claim number: CLM-26-0944"
+    },
+    "insured": {
+      "value": "Renee Castillo",
+      "page": 1,
+      "quote": "Insured: Renee Castillo"
+    },
+    "property_address": {
+      "value": "72 Brookhollow Drive, McKinney, TX 75070",
+      "page": 1,
+      "quote": "Property: 72 Brookhollow Drive, McKinney, TX 75070"
+    },
+    "policy_number": {
+      "value": "LPM-HO-5208813",
+      "page": 1,
+      "quote": "Policy number: LPM-HO-5208813"
+    },
+    "carrier": {
+      "value": "Lone Prairie Mutual",
+      "page": 1,
+      "quote": "Carrier: Lone Prairie Mutual"
+    },
+    "date_of_loss": {
+      "value": "2026-08-18",
+      "page": 1,
+      "quote": "Date of loss: 08/18/2026"
+    },
+    "cause_of_loss": {
+      "value": "Wind",
+      "page": 1,
+      "quote": "Type of loss: Wind"
+    },
+    "lines": [
+      {
+        "number": 1,
+        "room": "Roof",
+        "category": "RFG",
+        "description": "Tear off comp. shingles - 3 tab",
+        "quantity": "27.30",
+        "unit": "SQ",
+        "unit_price": "68.40",
+        "tax": "0.00",
+        "overhead_profit": "0.00",
+        "rcv": "1,867.32",
+        "depreciation": "410.81",
+        "depreciation_type": "recoverable",
+        "acv": "1,456.51",
+        "component": "roof covering",
+        "page": 2,
+        "quote": "1 RFG Tear off comp. shingles - 3 tab 27.30 SQ 68.40 0.00 0.00 1,867.32 (410.81) 1,456.51"
+      },
+      {
+        "number": 2,
+        "room": "Roof",
+        "category": "RFG",
+        "description": "3 tab - 25 yr. - comp. shingle rfg. - w/out felt",
+        "quantity": "30.67",
+        "unit": "SQ",
+        "unit_price": "286.10",
+        "tax": "325.76",
+        "overhead_profit": "0.00",
+        "rcv": "9,100.45",
+        "depreciation": "2,002.10",
+        "depreciation_type": "recoverable",
+        "acv": "7,098.35",
+        "component": "roof covering",
+        "page": 2,
+        "quote": "2 RFG 3 tab - 25 yr. - comp. shingle rfg. - w/out felt 30.67 SQ 286.10 325.76 0.00 9,100.45 (2,002.10) 7,098.35"
+      },
+      {
+        "number": 3,
+        "room": "Roof",
+        "category": "RFG",
+        "description": "Roofing felt - 15 lb.",
+        "quantity": "27.30",
+        "unit": "SQ",
+        "unit_price": "38.95",
+        "tax": "39.48",
+        "overhead_profit": "0.00",
+        "rcv": "1,102.82",
+        "depreciation": "242.62",
+        "depreciation_type": "recoverable",
+        "acv": "860.20",
+        "component": "roof covering",
+        "page": 2,
+        "quote": "3 RFG Roofing felt - 15 lb. 27.30 SQ 38.95 39.48 0.00 1,102.82 (242.62) 860.20"
+      },
+      {
+        "number": 4,
+        "room": "Roof",
+        "category": "RFG",
+        "description": "Drip edge",
+        "quantity": "214.00",
+        "unit": "LF",
+        "unit_price": "3.12",
+        "tax": "24.79",
+        "overhead_profit": "0.00",
+        "rcv": "692.47",
+        "depreciation": "152.34",
+        "depreciation_type": "recoverable",
+        "acv": "540.13",
+        "component": "flashing",
+        "page": 2,
+        "quote": "4 RFG Drip edge 214.00 LF 3.12 24.79 0.00 692.47 (152.34) 540.13"
+      },
+      {
+        "number": 5,
+        "room": "Roof",
+        "category": "RFG",
+        "description": "Ridge cap - composition shingles",
+        "quantity": "72.00",
+        "unit": "LF",
+        "unit_price": "7.96",
+        "tax": "21.28",
+        "overhead_profit": "0.00",
+        "rcv": "594.40",
+        "depreciation": "130.77",
+        "depreciation_type": "recoverable",
+        "acv": "463.63",
+        "component": "roof covering",
+        "page": 2,
+        "quote": "5 RFG Ridge cap - composition shingles 72.00 LF 7.96 21.28 0.00 594.40 (130.77) 463.63"
+      },
+      {
+        "number": 6,
+        "room": "Roof",
+        "category": "RFG",
+        "description": "Flashing - pipe jack",
+        "quantity": "3.00",
+        "unit": "EA",
+        "unit_price": "62.15",
+        "tax": "6.92",
+        "overhead_profit": "0.00",
+        "rcv": "193.37",
+        "depreciation": "42.54",
+        "depreciation_type": "recoverable",
+        "acv": "150.83",
+        "component": "flashing",
+        "page": 2,
+        "quote": "6 RFG Flashing - pipe jack 3.00 EA 62.15 6.92 0.00 193.37 (42.54) 150.83"
+      },
+      {
+        "number": 7,
+        "room": "Front Elevation",
+        "category": "GTR",
+        "description": "Gutter / downspout - aluminum - up to 5\"",
+        "quantity": "64.00",
+        "unit": "LF",
+        "unit_price": "10.86",
+        "tax": "25.80",
+        "overhead_profit": "0.00",
+        "rcv": "720.84",
+        "depreciation": "108.13",
+        "depreciation_type": "recoverable",
+        "acv": "612.71",
+        "component": "gutters",
+        "page": 2,
+        "quote": "7 GTR Gutter / downspout - aluminum - up to 5\" 64.00 LF 10.86 25.80 0.00 720.84 (108.13) 612.71"
+      },
+      {
+        "number": 8,
+        "room": "Left Elevation",
+        "category": "SDG",
+        "description": "Siding - vinyl",
+        "quantity": "140.00",
+        "unit": "SF",
+        "unit_price": "5.84",
+        "tax": "30.35",
+        "overhead_profit": "0.00",
+        "rcv": "847.95",
+        "depreciation": "127.19",
+        "depreciation_type": "recoverable",
+        "acv": "720.76",
+        "component": "siding",
+        "page": 2,
+        "quote": "8 SDG Siding - vinyl 140.00 SF 5.84 30.35 0.00 847.95 (127.19) 720.76"
+      },
+      {
+        "number": 9,
+        "room": "Left Elevation",
+        "category": "PNT",
+        "description": "Paint exterior trim - 2 coats",
+        "quantity": "120.00",
+        "unit": "LF",
+        "unit_price": "2.31",
+        "tax": "6.86",
+        "overhead_profit": "0.00",
+        "rcv": "284.06",
+        "depreciation": "42.61",
+        "depreciation_type": "recoverable",
+        "acv": "241.45",
+        "component": "siding",
+        "page": 2,
+        "quote": "9 PNT Paint exterior trim - 2 coats 120.00 LF 2.31 6.86 0.00 284.06 (42.61) 241.45"
+      }
+    ],
+    "summary": {
+      "line_item_total": {
+        "value": "14,922.44",
+        "page": 3,
+        "quote": "Line Item Total 14,922.44"
+      },
+      "tax": {
+        "value": "481.24",
+        "page": 3,
+        "quote": "Material Sales Tax 481.24"
+      },
+      "overhead_profit": {
+        "value": "0.00",
+        "page": 3,
+        "quote": "Overhead & Profit 0.00"
+      },
+      "rcv": {
+        "value": "15,403.68",
+        "page": 3,
+        "quote": "Replacement Cost Value 15,403.68"
+      },
+      "recoverable_depreciation": {
+        "value": "3,259.11",
+        "page": 3,
+        "quote": "Less Recoverable Depreciation (3,259.11)"
+      },
+      "non_recoverable_depreciation": {
+        "value": "0.00",
+        "page": 3,
+        "quote": "Less Non-recoverable Depreciation <0.00>"
+      },
+      "acv": {
+        "value": "12,144.57",
+        "page": 3,
+        "quote": "Actual Cash Value 12,144.57"
+      },
+      "deductible": {
+        "value": "6,400.00",
+        "page": 3,
+        "quote": "Less Deductible (2% wind/hail) (6,400.00)"
+      },
+      "net_claim": {
+        "value": "5,744.57",
+        "page": 3,
+        "quote": "Net Claim 5,744.57"
+      }
+    }
+  }
+}
